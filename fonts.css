@@ -1,30 +1,44 @@
 @font-face {
-  font-family: 'Amiri';
+  font-family: 'Readex Pro';
   font-style: normal;
   font-display: swap;
   font-weight: 400;
-  src: url(fonts/amiri-arabic-400-normal.woff2) format('woff2');
+  src: url(fonts/readex-pro-arabic-400-normal.woff2) format('woff2');
 }
 @font-face {
-  font-family: 'Amiri';
+  font-family: 'Readex Pro';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url(fonts/readex-pro-arabic-500-normal.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Readex Pro';
   font-style: normal;
   font-display: swap;
   font-weight: 700;
-  src: url(fonts/amiri-arabic-700-normal.woff2) format('woff2');
+  src: url(fonts/readex-pro-arabic-700-normal.woff2) format('woff2');
 }
 @font-face {
-  font-family: 'Amiri';
+  font-family: 'Readex Pro';
   font-style: normal;
   font-display: swap;
   font-weight: 400;
-  src: url(fonts/amiri-latin-400-normal.woff2) format('woff2');
+  src: url(fonts/readex-pro-latin-400-normal.woff2) format('woff2');
 }
 @font-face {
-  font-family: 'Amiri';
+  font-family: 'Readex Pro';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url(fonts/readex-pro-latin-500-normal.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Readex Pro';
   font-style: normal;
   font-display: swap;
   font-weight: 700;
-  src: url(fonts/amiri-latin-700-normal.woff2) format('woff2');
+  src: url(fonts/readex-pro-latin-700-normal.woff2) format('woff2');
 }
 @font-face {
   font-family: 'Tajawal';
