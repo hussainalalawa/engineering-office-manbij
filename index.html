@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>مكتب الأمانة للهندسة والمساحة | منبج</title>
+    <meta name="description" content="مكتب الأمانة للهندسة والمساحة - خبرة أكثر من 20 عاماً في الأعمال المساحية، تقسيم الأراضي، وحسم الحدود في منبج والمنطقة.">
+    
+    <link rel="canonical" href="https://YOUR-DOMAIN.com/">
+    <meta name="theme-color" content="#1C1917">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_AR">
+    <meta property="og:site_name" content="مكتب الأمانة للهندسة والمساحة">
+    <meta property="og:title" content="مكتب الأمانة للهندسة والمساحة | منبج">
+    <meta property="og:description" content="مكتب الأمانة للهندسة والمساحة - خبرة أكثر من 20 عاماً في الأعمال المساحية، تقسيم الأراضي، وحسم الحدود في منبج والمنطقة.">
+    <meta property="og:url" content="https://YOUR-DOMAIN.com/">
+    <meta property="og:image" content="https://YOUR-DOMAIN.com/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preload" href="fonts/tajawal-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/amiri-arabic-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="tailwind.css">
+    <link rel="stylesheet" href="fonts.css">
+    <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "مكتب الأمانة للهندسة والمساحة", "description": "مكتب الأمانة للهندسة والمساحة - خبرة أكثر من 20 عاماً في الأعمال المساحية، تقسيم الأراضي، وحسم الحدود في منبج والمنطقة.", "url": "https://YOUR-DOMAIN.com/", "image": "https://YOUR-DOMAIN.com/og-image.jpg", "telephone": "+963937086004", "address": {"@type": "PostalAddress", "addressLocality": "منبج", "addressCountry": "SY"}, "areaServed": ["منبج", "الباب", "جرابلس", "إعزاز", "تل أبيض"], "founder": {"@type": "Person", "name": "عساف حسين العلاوة"}}</script>
+</head>
+<body class="bg-brand-ivory text-brand-ink font-sans antialiased selection:bg-brand-terracotta selection:text-white">
+
+    <!-- Navbar -->
+    <nav class="sticky top-0 z-50 bg-brand-ivory/90 backdrop-blur-md border-b border-brand-stone transition-all">
+        <div class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
+            
+            <!-- Wordmark Logo -->
+            <a href="#" class="group flex items-center gap-3">
+                <!-- الرمز الهندسي البسيط: نقطة مساحية + قوس حدود -->
+                <div class="w-8 h-8 rounded-full border border-brand-terracotta flex items-center justify-center relative">
+                    <div class="w-1.5 h-1.5 bg-brand-terracotta rounded-full"></div>
+                    <div class="absolute -top-1 w-3 h-0.5 bg-brand-terracotta"></div>
+                </div>
+                <div>
+                    <span class="font-heading font-bold text-2xl tracking-wide block leading-none text-brand-ink">الأمانة</span>
+                    <span class="text-xs tracking-widest text-brand-muted uppercase font-medium mt-1 block">للهندسة والمساحة</span>
+                </div>
+            </a>
+
+            <!-- Desktop Links -->
+            <div class="hidden md:flex items-center space-x-10 space-x-reverse text-sm font-medium text-brand-ink/80">
+                <a href="#about" class="hover:text-brand-terracotta transition-colors">عن المكتب</a>
+                <a href="#projects" class="hover:text-brand-terracotta transition-colors">أعمالنا</a>
+                <a href="#problems" class="hover:text-brand-terracotta transition-colors">حل المشكلات</a>
+                <a href="#services" class="hover:text-brand-terracotta transition-colors">الخدمات</a>
+                <a href="#areas" class="hover:text-brand-terracotta transition-colors">التغطية</a>
+                <a href="#contact" class="hover:text-brand-terracotta transition-colors">التواصل</a>
+            </div>
+
+            <!-- Discrete Action -->
+            <a href="https://wa.me/963937086004" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-2 border border-brand-ink/20 hover:border-brand-terracotta px-4 py-2 rounded-md text-xs font-medium transition-all hover:text-brand-terracotta">
+                <i class="fa-brands fa-whatsapp text-sm"></i>
+                <span>تحدث مع المكتب</span>
+            </a>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="menu-btn" class="md:hidden text-xl text-brand-ink focus:outline-none p-1" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobile-menu">
+                <i class="fa-solid fa-bars-staggered"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-brand-ivory border-b border-brand-stone px-6 py-4 space-y-1 font-medium text-sm">
+            <a href="#about" class="block py-2.5 hover:text-brand-terracotta">عن المكتب</a>
+            <a href="#projects" class="block py-2.5 hover:text-brand-terracotta">أعمالنا</a>
+            <a href="#problems" class="block py-2.5 hover:text-brand-terracotta">حل المشكلات</a>
+            <a href="#services" class="block py-2.5 hover:text-brand-terracotta">الخدمات</a>
+            <a href="#areas" class="block py-2.5 hover:text-brand-terracotta">التغطية</a>
+            <a href="#contact" class="block py-2.5 text-brand-terracotta font-bold">تحدث مع المكتب عبر واتساب</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section: Quiet, Dignified, Grounded -->
+    <section id="about" class="relative py-20 lg:py-32 architectural-grid">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Hero Text -->
+                <div class="lg:col-span-7 space-y-8">
+                    <div class="inline-flex items-center gap-2 text-xs font-semibold text-brand-terracotta tracking-wider">
+                        <span class="w-2 h-2 rounded-full bg-brand-terracotta"></span>
+                        خبرة محلية تتجاوز 20 عاماً في منبج والمنطقة
+                    </div>
+
+                    <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-normal leading-[1.2] text-brand-ink">
+                        خبرة تُعرف في الأرض،<br>
+                        <span class="italic text-brand-terracotta">ودقة تُثبت على المخطط.</span>
+                    </h1>
+
+                    <p class="text-brand-muted text-base sm:text-lg leading-relaxed max-w-xl font-light">
+                        مكتب الأمانة للهندسة والمساحة بإدارة <strong class="text-brand-ink font-semibold">المهندس عساف حسين العلاوة</strong>. نسخر المعرفة العريقة بالمنطقة والقياس الميداني الدقيق لحفظ الحقوق وتخطيط الأرض بثقة وأمانة.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                        <a href="https://wa.me/963937086004" target="_blank" rel="noopener noreferrer" class="bg-brand-ink hover:bg-brand-terracotta text-white px-7 py-3.5 rounded-md text-sm font-medium transition-colors inline-flex items-center justify-center gap-3">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>تواصل مع المكتب مباشرة</span>
+                        </a>
+                        <a href="#services" class="border border-brand-stone hover:border-brand-ink text-brand-ink px-7 py-3.5 rounded-md text-sm font-medium transition-colors text-center">
+                            تعرّف على الخدمات
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Authentic Photography Frame — Team Carousel (No Portrait Suits) -->
+                <div class="lg:col-span-5">
+                    <div class="relative pl-4 pb-4">
+                        <div class="absolute inset-0 border border-brand-stone rounded-lg translate-x-3 translate-y-3 pointer-events-none"></div>
+
+                        <!-- Fixed viewport wrapper: does NOT scroll. Hover zones anchor here so they
+                             stay put over the visible frame regardless of which card is scrolled into view. -->
+                        <div class="relative">
+                            <div id="team-carousel"
+                                 class="team-carousel flex gap-4 overflow-x-auto snap-x snap-mandatory scroll-smooth"
+                                 role="region"
+                                 aria-label="المهندس عساف حسين العلاوة">
+
+                                <!-- Member 1 — عساف حسين العلاوة (real photo) -->
+                                <div class="team-card snap-start shrink-0 w-full relative bg-brand-stone rounded-lg overflow-hidden shadow-sm aspect-[4/5]">
+                                    <img src="assaf-alawa.jpg"
+                                         alt="المهندس عساف حسين العلاوة في الموقع الميداني"
+                                         width="800" height="1066" fetchpriority="high"
+                                         class="w-full h-full object-cover grayscale contrast-125 hover:grayscale-0 transition-all duration-700">
+                                    <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-brand-ink/90 via-brand-ink/40 to-transparent p-6 text-white">
+                                        <div class="font-heading text-lg font-bold">المهندس عساف حسين العلاوة</div>
+                                        <div class="text-xs text-stone-300 font-light mt-0.5">مؤسس المكتب — عمل ميداني مستمر ورسالة أمانة تُبنى يومياً.</div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <!-- Hover zones (desktop only, toggled on via JS): fixed over the frame,
+                                 not tied to any single card, so prev/next always works from anywhere. -->
+                            <button type="button" class="carousel-hover-zone carousel-hover-zone-prev" data-dir="prev" aria-hidden="true" tabindex="-1">
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </button>
+                            <button type="button" class="carousel-hover-zone carousel-hover-zone-next" data-dir="next" aria-hidden="true" tabindex="-1">
+                                <i class="fa-solid fa-chevron-left"></i>
+                            </button>
+                        </div>
+
+                        <!-- Dot indicators, driven by script.js -->
+                        <div id="team-carousel-dots" class="flex justify-center gap-1.5 mt-4"></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Notable Projects: Credentials -->
+    <section id="projects" class="py-20 border-y border-brand-stone bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="mb-12">
+                <span class="text-xs font-semibold text-brand-terracotta tracking-wider block mb-2">سجل حافل بالخبرة</span>
+                <h2 class="font-heading text-3xl sm:text-4xl text-brand-ink">من المشاريع التي عمل عليها المهندس عساف حسين العلاوة</h2>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-6">
+                <div class="flex items-start gap-4 p-6 border border-brand-stone rounded-lg hover:border-brand-terracotta transition-colors">
+                    <div class="w-11 h-11 rounded-full bg-brand-ink text-brand-ivory flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-water text-sm"></i>
+                    </div>
+                    <div>
+                        <div class="text-xs font-semibold text-brand-terracotta tracking-wider uppercase mb-1">ري وزراعة</div>
+                        <div class="font-heading text-lg text-brand-ink">مشاريع ري دير الزور</div>
+                    </div>
+                </div>
+
+                <div class="flex items-start gap-4 p-6 border border-brand-stone rounded-lg hover:border-brand-terracotta transition-colors">
+                    <div class="w-11 h-11 rounded-full bg-brand-ink text-brand-ivory flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-hotel text-sm"></i>
+                    </div>
+                    <div>
+                        <div class="text-xs font-semibold text-brand-terracotta tracking-wider uppercase mb-1">منشآت فندقية</div>
+                        <div class="font-heading text-lg text-brand-ink">فندق الشيراتون حلب</div>
+                    </div>
+                </div>
+
+                <div class="flex items-start gap-4 p-6 border border-brand-stone rounded-lg hover:border-brand-terracotta transition-colors">
+                    <div class="w-11 h-11 rounded-full bg-brand-ink text-brand-ivory flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-bridge-water text-sm"></i>
+                    </div>
+                    <div>
+                        <div class="text-xs font-semibold text-brand-terracotta tracking-wider uppercase mb-1">بنية تحتية</div>
+                        <div class="font-heading text-lg text-brand-ink">سد تشرين</div>
+                    </div>
+                </div>
+
+                <div class="flex items-start gap-4 p-6 border border-brand-stone rounded-lg hover:border-brand-terracotta transition-colors">
+                    <div class="w-11 h-11 rounded-full bg-brand-ink text-brand-ivory flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-industry text-sm"></i>
+                    </div>
+                    <div>
+                        <div class="text-xs font-semibold text-brand-terracotta tracking-wider uppercase mb-1">صناعي</div>
+                        <div class="font-heading text-lg text-brand-ink">معمل أسمنت الجلبية</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Narrative Section: Honest Principles -->
+    <section class="py-16 bg-stone-100/60 border-y border-brand-stone">
+        <div class="max-w-4xl mx-auto px-6 text-center space-y-4">
+            <h2 class="font-heading text-2xl sm:text-3xl text-brand-ink">الأرض لا تتكلم... لكن القياس يتكلم</h2>
+            <p class="text-brand-muted text-sm sm:text-base leading-relaxed max-w-2xl mx-auto font-light">
+                عندما تتعدد الروايات وتختلف الآراء حول الحدود والأنصبة، نعود دائماً إلى ما يمكن قياسه وتوثيقه. المخطط المساحي الهادئ والدقيق هو أفضل ختام لأي خلاف.
+            </p>
+        </div>
+    </section>
+
+    <!-- Problem-First UX Section -->
+    <section id="problems" class="py-24">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="mb-16">
+                <span class="text-xs font-semibold text-brand-terracotta tracking-wider block mb-2">الدليل الميداني</span>
+                <h2 class="font-heading text-3xl sm:text-4xl text-brand-ink">هل وصلت إلى هنا بسبب مشكلة في الأرض؟</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Question 1 -->
+                <div class="p-8 border border-brand-stone rounded-lg hover:border-brand-terracotta transition-colors bg-white/40">
+                    <span class="text-xs font-mono text-brand-terracotta block mb-2">01</span>
+                    <h3 class="font-heading text-xl text-brand-ink mb-3">أريد تقسيم أرضي بين الورثة أو الشركاء</h3>
+                    <p class="text-brand-muted text-sm leading-relaxed mb-6">نبدأ برفع الأرض مساحياً، ثم إفراز الأنصبة بحيادية تامة تضمن لكل ذي حق حقه دون محاباة.</p>
+                    <a href="https://wa.me/963937086004?text=استفسار%20عن%20تقسيم%20أرض" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-brand-ink hover:text-brand-terracotta inline-flex items-center gap-2">
+                        <span>اطلب استشارة حول القسمة</span>
+                        <i class="fa-solid fa-arrow-left text-[10px]"></i>
+                    </a>
+                </div>
+
+                <!-- Question 2 -->
+                <div class="p-8 border border-brand-stone rounded-lg hover:border-brand-terracotta transition-colors bg-white/40">
+                    <span class="text-xs font-mono text-brand-terracotta block mb-2">02</span>
+                    <h3 class="font-heading text-xl text-brand-ink mb-3">لدي خلاف أو غموض في حدود الملكية</h3>
+                    <p class="text-brand-muted text-sm leading-relaxed mb-6">نعود إلى القياسات الميدانية والمعالم الموثوقة لتثبيت النقاط الحاسمة وإنهاء التداخلات.</p>
+                    <a href="https://wa.me/963937086004?text=استفسار%20عن%20تثبيت%20حدود" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-brand-ink hover:text-brand-terracotta inline-flex items-center gap-2">
+                        <span>استفسر عن تثبيت الحدود</span>
+                        <i class="fa-solid fa-arrow-left text-[10px]"></i>
+                    </a>
+                </div>
+
+                <!-- Question 3 -->
+                <div class="p-8 border border-brand-stone rounded-lg hover:border-brand-terracotta transition-colors bg-white/40">
+                    <span class="text-xs font-mono text-brand-terracotta block mb-2">03</span>
+                    <h3 class="font-heading text-xl text-brand-ink mb-3">أريد البناء وتوقيع المحاور على الطبيعة</h3>
+                    <p class="text-brand-muted text-sm leading-relaxed mb-6">ننقل المخطط الهندسي إلى الأرض بدقة مليمترية قبل صب القواعد والأعمدة لمنع أي بروز.</p>
+                    <a href="https://wa.me/963937086004?text=استفسار%20عن%20توقيع%20بناء" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-brand-ink hover:text-brand-terracotta inline-flex items-center gap-2">
+                        <span>احجز التوقيع المساحي</span>
+                        <i class="fa-solid fa-arrow-left text-[10px]"></i>
+                    </a>
+                </div>
+
+                <!-- Question 4 -->
+                <div class="p-8 border border-brand-stone rounded-lg hover:border-brand-terracotta transition-colors bg-white/40">
+                    <span class="text-xs font-mono text-brand-terracotta block mb-2">04</span>
+                    <h3 class="font-heading text-xl text-brand-ink mb-3">أبحث عن تصميم معماري يناسب أرضي واحتياجي</h3>
+                    <p class="text-brand-muted text-sm leading-relaxed mb-6">نصمم مساحتك المعمارية بناءً على رفع دقيق للواقع واستغلال ذكي لكل متر دون هدر.</p>
+                    <a href="https://wa.me/963937086004?text=استفسار%20عن%20تصميم%20معماري" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-brand-ink hover:text-brand-terracotta inline-flex items-center gap-2">
+                        <span>ناقش فكرة تصميمك</span>
+                        <i class="fa-solid fa-arrow-left text-[10px]"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services: Architectural Catalogue Style -->
+    <section id="services" class="py-24 bg-stone-100/40 border-t border-brand-stone">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="mb-16">
+                <span class="text-xs font-semibold text-brand-terracotta tracking-wider block mb-2">منظومة العمل</span>
+                <h2 class="font-heading text-3xl sm:text-4xl text-brand-ink">خدمات المكتب</h2>
+            </div>
+
+            <div class="space-y-12">
+                <!-- Service 01 -->
+                <div class="grid md:grid-cols-12 gap-6 items-start border-b border-brand-stone pb-10">
+                    <div class="md:col-span-2 font-mono text-2xl text-brand-terracotta font-light">01</div>
+                    <div class="md:col-span-4 font-heading text-2xl text-brand-ink">تقسيم الأراضي وتخطيط المقاسم</div>
+                    <div class="md:col-span-6 text-brand-muted text-sm leading-relaxed font-light">
+                        مساحة واحدة يمكن أن تصبح مخططاً استثمارياً أو سكنياً واضحاً. نقوم بتنظيم المقاسم وتحديد الشوارع والارتدادات المعتمدة مع إيجاد التوازن بين الاستغلال التجاري وسهولة الحركة.
+                    </div>
+                </div>
+
+                <!-- Service 02 -->
+                <div class="grid md:grid-cols-12 gap-6 items-start border-b border-brand-stone pb-10">
+                    <div class="md:col-span-2 font-mono text-2xl text-brand-terracotta font-light">02</div>
+                    <div class="md:col-span-4 font-heading text-2xl text-brand-ink">تثبيت الحدود وحل نزاعات الملكية</div>
+                    <div class="md:col-span-6 text-brand-muted text-sm leading-relaxed font-light">
+                        عندما تختلف الروايات، نعود إلى الأرض والقياس والمخطط. نعتمد على وثائق موثوقة ورفع مساحي حديث لحسم الخلافات وتثبيت الزوايا بدقة تنهي النزاع بشفافية.
+                    </div>
+                </div>
+
+                <!-- Service 03 -->
+                <div class="grid md:grid-cols-12 gap-6 items-start border-b border-brand-stone pb-10">
+                    <div class="md:col-span-2 font-mono text-2xl text-brand-terracotta font-light">03</div>
+                    <div class="md:col-span-4 font-heading text-2xl text-brand-ink">التوقيع المساحي للبناء والمنشآت</div>
+                    <div class="md:col-span-6 text-brand-muted text-sm leading-relaxed font-light">
+                        من المخطط إلى الأرض، ننقل المحاور والأبعاد والمنسوب لتوجيه الحفر وصب القواعد والأعمدة، مما يضمن طابقية التنفيذ مع المخطط الهندسي تماماً.
+                    </div>
+                </div>
+
+                <!-- Service 04 -->
+                <div class="grid md:grid-cols-12 gap-6 items-start pb-6">
+                    <div class="md:col-span-2 font-mono text-2xl text-brand-terracotta font-light">04</div>
+                    <div class="md:col-span-4 font-heading text-2xl text-brand-ink">التصميم المعماري والفراغي</div>
+                    <div class="md:col-span-6 text-brand-muted text-sm leading-relaxed font-light">
+                        تصميم يحترم طبيعة الأرض وطريقة استخدام أصحابها. ندمج بين المتطلبات المعيشية المحلية والحلول المعمارية الحديثة التي تنظم الإنارة، التهوية، والخصوصية.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline / Story: 20 Years of Ground Experience -->
+    <section class="py-24 border-t border-brand-stone">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-5 space-y-4">
+                    <span class="text-xs font-semibold text-brand-terracotta tracking-wider block">مسيرة العمل</span>
+                    <h2 class="font-heading text-3xl sm:text-4xl text-brand-ink">أكثر من 20 عاماً بين المخطط والأرض</h2>
+                    <p class="text-brand-muted text-sm leading-relaxed font-light">
+                        ليست المسألة مجرد سنوات، بل هي معرفة دقيقة بطبيعة كل منطقة في منبج ومحيطها، وفهم للتاريخ العقاري والجغرافي للأراضي.
+                    </p>
+                </div>
+
+                <!-- Timeline / Contour Diagram -->
+                <div class="lg:col-span-7">
+                    <div class="relative pl-6 border-r border-brand-stone space-y-10 pr-6">
+                        
+                        <div class="relative">
+                            <span class="absolute -right-[31px] top-1.5 w-2.5 h-2.5 rounded-full bg-brand-terracotta"></span>
+                            <div class="font-heading text-lg text-brand-ink">منبج والأرياف المجاورة</div>
+                            <div class="text-xs text-brand-muted mt-1 font-light">المركز والبدايات في العمل الهندسي والمساحي وتوثيق ملكيات الأراضي.</div>
+                        </div>
+
+                        <div class="relative">
+                            <span class="absolute -right-[31px] top-1.5 w-2.5 h-2.5 rounded-full bg-brand-ink"></span>
+                            <div class="font-heading text-lg text-brand-ink">أعمال الرفع والتثبيت الجيوديسي</div>
+                            <div class="text-xs text-brand-muted mt-1 font-light">آلاف الهكتارات والمقاسم السكنية والزراعية التي تم رفعها وتثبيت حدودها.</div>
+                        </div>
+
+                        <div class="relative">
+                            <span class="absolute -right-[31px] top-1.5 w-2.5 h-2.5 rounded-full bg-brand-ink"></span>
+                            <div class="font-heading text-lg text-brand-ink">التوسع والتخطيط المعماري المتكامل</div>
+                            <div class="text-xs text-brand-muted mt-1 font-light">دمج الخبرة المساحية الميدانية مع الحلول المعمارية والتصميمية الحديثة.</div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us: Grounded Reasons -->
+    <section class="py-20 bg-brand-ink text-brand-ivory">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="mb-16">
+                <h2 class="font-heading text-3xl sm:text-4xl text-white">لماذا يقصد الناس مكتب الأمانة؟</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="space-y-3">
+                    <div class="text-brand-terracotta text-sm font-semibold">أولاً</div>
+                    <h3 class="font-heading text-xl text-white">لأن الأرض تحتاج إلى من يعرفها</h3>
+                    <p class="text-stone-400 text-sm leading-relaxed font-light">
+                        الخبرة الطويلة في المنطقة تجعل التعامل مع تفاصيل الأراضي والحدود السابقة أمراً قائماً على معرفة سابقة لا على التخمين.
+                    </p>
+                </div>
+
+                <div class="space-y-3">
+                    <div class="text-brand-terracotta text-sm font-semibold">ثانياً</div>
+                    <h3 class="font-heading text-xl text-white">الحيادية التامة والأمانة</h3>
+                    <p class="text-stone-400 text-sm leading-relaxed font-light">
+                        السمعة التي تبنى عبر السنوات تعتمد على قول الحقيقة الهندسية للجميع دون تحيز، وهو السر في ثقة الورثة والشركاء.
+                    </p>
+                </div>
+
+                <div class="space-y-3">
+                    <div class="text-brand-terracotta text-sm font-semibold">ثالثاً</div>
+                    <h3 class="font-heading text-xl text-white">التكامل من المخطط إلى البناء</h3>
+                    <p class="text-stone-400 text-sm leading-relaxed font-light">
+                        لا تحتاج للتنقل بين عدة جهات؛ فنحن نرفع الأرض، ونخططها، ونوقعها مساحياً، ونقدم لها التصميم المعماري المناسب.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coverage Map Section: Minimal Architectural Survey Concept -->
+    <section id="areas" class="py-24">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-5 space-y-4">
+                    <span class="text-xs font-semibold text-brand-terracotta tracking-wider block">نطاق العمل الميداني</span>
+                    <h2 class="font-heading text-3xl sm:text-4xl text-brand-ink">التغطية الميدانية</h2>
+                    <p class="text-brand-muted text-sm leading-relaxed font-light">
+                        يتواجد فريقنا الميداني بانتظام في مدينة منبج والمناطق المجاورة، مع الاستعداد الكامل للتنقل والقياس الميداني حسب طبيعة المشروع.
+                    </p>
+                </div>
+
+                <!-- Minimalist Regional Map Diagram -->
+                <div class="lg:col-span-7 bg-stone-100/60 p-8 rounded-lg border border-brand-stone relative">
+                    <div class="text-xs font-mono text-brand-muted mb-6">REGIONAL MAP COVERAGE // SYRIA NORTH</div>
+                    
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 font-heading text-lg">
+                        <div class="city-flip city-flip-primary" tabindex="0">
+                            <div class="city-flip-inner">
+                                <div class="city-flip-face city-flip-front">
+                                    <div class="text-brand-ink font-bold">منبج</div>
+                                    <div class="text-xs font-sans text-brand-muted font-normal mt-0.5">المركز والأرياف</div>
+                                </div>
+                                <div class="city-flip-face city-flip-back">
+                                    <img src="city-manbij.jpg" alt="خريطة مدينة منبج" loading="lazy">
+                                    <button type="button" class="city-flip-expand" data-full-src="city-manbij-lg.jpg" data-full-alt="خريطة مدينة منبج" aria-label="عرض خريطة منبج بحجم أكبر">
+                                        <i class="fa-solid fa-expand"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="city-flip" tabindex="0">
+                            <div class="city-flip-inner">
+                                <div class="city-flip-face city-flip-front">
+                                    <div class="text-brand-ink font-bold">الباب</div>
+                                    <div class="text-xs font-sans text-brand-muted font-normal mt-0.5">المدينة والريف</div>
+                                </div>
+                                <div class="city-flip-face city-flip-back">
+                                    <img src="city-al-bab.jpg" alt="خريطة مدينة الباب" loading="lazy">
+                                    <button type="button" class="city-flip-expand" data-full-src="city-al-bab-lg.jpg" data-full-alt="خريطة مدينة الباب" aria-label="عرض خريطة الباب بحجم أكبر">
+                                        <i class="fa-solid fa-expand"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="city-flip" tabindex="0">
+                            <div class="city-flip-inner">
+                                <div class="city-flip-face city-flip-front">
+                                    <div class="text-brand-ink font-bold">جرابلس</div>
+                                    <div class="text-xs font-sans text-brand-muted font-normal mt-0.5">المنطقة والمحيط</div>
+                                </div>
+                                <div class="city-flip-face city-flip-back">
+                                    <img src="city-jarablus.jpg" alt="خريطة مدينة جرابلس" loading="lazy">
+                                    <button type="button" class="city-flip-expand" data-full-src="city-jarablus-lg.jpg" data-full-alt="خريطة مدينة جرابلس" aria-label="عرض خريطة جرابلس بحجم أكبر">
+                                        <i class="fa-solid fa-expand"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="city-flip" tabindex="0">
+                            <div class="city-flip-inner">
+                                <div class="city-flip-face city-flip-front">
+                                    <div class="text-brand-ink font-bold">إعزاز</div>
+                                    <div class="text-xs font-sans text-brand-muted font-normal mt-0.5">المحيط الميداني</div>
+                                </div>
+                                <div class="city-flip-face city-flip-back">
+                                    <img src="city-azaz.jpg" alt="خريطة مدينة إعزاز" loading="lazy">
+                                    <button type="button" class="city-flip-expand" data-full-src="city-azaz-lg.jpg" data-full-alt="خريطة مدينة إعزاز" aria-label="عرض خريطة إعزاز بحجم أكبر">
+                                        <i class="fa-solid fa-expand"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="city-flip" tabindex="0">
+                            <div class="city-flip-inner">
+                                <div class="city-flip-face city-flip-front">
+                                    <div class="text-brand-ink font-bold">تل أبيض</div>
+                                    <div class="text-xs font-sans text-brand-muted font-normal mt-0.5">المناطق المجاورة</div>
+                                </div>
+                                <div class="city-flip-face city-flip-back">
+                                    <img src="city-tell-abyad.jpg" alt="خريطة مدينة تل أبيض" loading="lazy">
+                                    <button type="button" class="city-flip-expand" data-full-src="city-tell-abyad-lg.jpg" data-full-alt="خريطة مدينة تل أبيض" aria-label="عرض خريطة تل أبيض بحجم أكبر">
+                                        <i class="fa-solid fa-expand"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Soft Invite CTA: Respectful Conversation -->
+    <section id="contact" class="py-20 bg-stone-100/80 border-t border-brand-stone">
+        <div class="max-w-4xl mx-auto px-6 text-center space-y-6">
+            <h2 class="font-heading text-3xl sm:text-4xl text-brand-ink">هل لديك أرض أو مشكلة تحتاج إلى قياس؟</h2>
+            <p class="text-brand-muted text-base leading-relaxed max-w-xl mx-auto font-light">
+                تواصل معنا وحدثنا عن موقعك وما تحتاج إليه. يسعدنا استقبال استفساراتك وتقديم المشورة الهندسية والمساحية المناسبة.
+            </p>
+
+            <div class="pt-4 flex flex-col sm:flex-row justify-center gap-4">
+                <a href="https://wa.me/963937086004" target="_blank" rel="noopener noreferrer" class="bg-brand-ink hover:bg-brand-terracotta text-white px-8 py-4 rounded-md text-sm font-medium transition-colors inline-flex items-center justify-center gap-3">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>تحدث مع المكتب عبر واتساب</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-ink text-stone-400 py-12 border-t border-stone-800 text-xs">
+        <div class="max-w-6xl mx-auto px-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+            <div class="space-y-3">
+                <div class="font-heading text-xl text-white">مكتب الأمانة</div>
+                <p class="font-light leading-relaxed">خبرة أكثر من 20 عاماً، ومعرفة تبدأ من الأرض وترسخ على المخطط.</p>
+            </div>
+
+            <div>
+                <div class="text-white font-semibold mb-3">العنوان والموقع</div>
+                <p class="font-light leading-relaxed">منبج — بالقرب من السارية</p>
+                <p class="font-light text-stone-500 mt-1">تغطية شاملة لمنبج والمدن المجاورة</p>
+            </div>
+
+            <div>
+                <div class="text-white font-semibold mb-3">التصفح</div>
+                <ul class="space-y-2 font-light">
+                    <li><a href="#about" class="hover:text-white transition-colors">عن المكتب</a></li>
+                    <li><a href="#services" class="hover:text-white transition-colors">الخدمات الهندسية</a></li>
+                    <li><a href="#areas" class="hover:text-white transition-colors">التغطية الميدانية</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <div class="text-white font-semibold mb-3">التواصل المباشر</div>
+                <a href="https://wa.me/963937086004" target="_blank" rel="noopener noreferrer" class="text-brand-terracotta hover:underline font-mono">واتساب: عبر الرابط المباشر</a>
+            </div>
+        </div>
+
+        <div class="max-w-6xl mx-auto px-6 border-t border-stone-800/80 pt-6 text-center text-stone-500 font-light">
+            <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 mb-3 text-stone-400"><a href="legal.html#privacy" class="hover:text-white transition-colors">سياسة الخصوصية</a><a href="legal.html#terms" class="hover:text-white transition-colors">شروط الاستخدام</a><a href="legal.html#copyright" class="hover:text-white transition-colors">حقوق النشر والمصادر</a></div>
+            <div>جميع الحقوق محفوظة © 2026 - مكتب الأمانة للهندسة والمساحة</div>
+            <div class="text-xs text-stone-400 mt-2">بيانات الخرائط © مساهمو OpenStreetMap</div>
+        </div>
+    </footer>
+
+    <!-- Image Lightbox: opened by the expand button on city map images -->
+    <div id="image-lightbox" class="lightbox-overlay" role="dialog" aria-modal="true" aria-label="عرض الصورة بحجم كامل">
+        <button type="button" class="lightbox-close" aria-label="إغلاق">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <img id="lightbox-img" src="" alt="">
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
