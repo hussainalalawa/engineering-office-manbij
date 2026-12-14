@@ -3,96 +3,32 @@
   font-style: normal;
   font-display: swap;
   font-weight: 400;
-  src: url(fonts/readex-pro-arabic-400-normal.woff2) format('woff2');
+  src: url('./readex-pro-v27-latin-regular.woff2') format('woff2');
+  unicode-range: U+0000-024F;
 }
-@font-face {
-  font-family: 'Readex Pro';
-  font-style: normal;
-  font-display: swap;
-  font-weight: 500;
-  src: url(fonts/readex-pro-arabic-500-normal.woff2) format('woff2');
-}
-@font-face {
-  font-family: 'Readex Pro';
-  font-style: normal;
-  font-display: swap;
-  font-weight: 700;
-  src: url(fonts/readex-pro-arabic-700-normal.woff2) format('woff2');
-}
-@font-face {
-  font-family: 'Readex Pro';
-  font-style: normal;
-  font-display: swap;
-  font-weight: 400;
-  src: url(fonts/readex-pro-latin-400-normal.woff2) format('woff2');
-}
-@font-face {
-  font-family: 'Readex Pro';
-  font-style: normal;
-  font-display: swap;
-  font-weight: 500;
-  src: url(fonts/readex-pro-latin-500-normal.woff2) format('woff2');
-}
-@font-face {
-  font-family: 'Readex Pro';
-  font-style: normal;
-  font-display: swap;
-  font-weight: 700;
-  src: url(fonts/readex-pro-latin-700-normal.woff2) format('woff2');
-}
-@font-face {
-  font-family: 'Tajawal';
-  font-style: normal;
-  font-display: swap;
-  font-weight: 300;
-  src: url(fonts/tajawal-arabic-300-normal.woff2) format('woff2');
-}
+
 @font-face {
   font-family: 'Tajawal';
   font-style: normal;
   font-display: swap;
   font-weight: 400;
-  src: url(fonts/tajawal-arabic-400-normal.woff2) format('woff2');
+  src: url('./fonts/tajawal-arabic-regular.ttf') format('truetype');
+  unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF;
 }
-@font-face {
-  font-family: 'Tajawal';
-  font-style: normal;
-  font-display: swap;
-  font-weight: 500;
-  src: url(fonts/tajawal-arabic-500-normal.woff2) format('woff2');
-}
+
 @font-face {
   font-family: 'Tajawal';
   font-style: normal;
   font-display: swap;
   font-weight: 700;
-  src: url(fonts/tajawal-arabic-700-normal.woff2) format('woff2');
+  src: url('./fonts/tajawal-arabic-bold.ttf') format('truetype');
+  unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF;
 }
-@font-face {
-  font-family: 'Tajawal';
-  font-style: normal;
-  font-display: swap;
-  font-weight: 300;
-  src: url(fonts/tajawal-latin-300-normal.woff2) format('woff2');
+
+.font-sans {
+  font-family: 'Tajawal', 'Readex Pro', Tahoma, Arial, sans-serif;
 }
-@font-face {
-  font-family: 'Tajawal';
-  font-style: normal;
-  font-display: swap;
-  font-weight: 400;
-  src: url(fonts/tajawal-latin-400-normal.woff2) format('woff2');
-}
-@font-face {
-  font-family: 'Tajawal';
-  font-style: normal;
-  font-display: swap;
-  font-weight: 500;
-  src: url(fonts/tajawal-latin-500-normal.woff2) format('woff2');
-}
-@font-face {
-  font-family: 'Tajawal';
-  font-style: normal;
-  font-display: swap;
-  font-weight: 700;
-  src: url(fonts/tajawal-latin-700-normal.woff2) format('woff2');
+
+.font-heading {
+  font-family: 'Tajawal', 'Readex Pro', Tahoma, Arial, sans-serif;
 }

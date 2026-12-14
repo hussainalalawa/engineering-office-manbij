@@ -1,5 +1,17 @@
 document.addEventListener('DOMContentLoaded', () => {
 
+    const whatsappNumber = document.querySelector('meta[name="whatsapp-number"]')?.content;
+    if (!/^\d+$/.test(whatsappNumber || '')) {
+        console.error('WhatsApp number is missing or invalid; direct-link fallbacks remain active.');
+    } else {
+        document.querySelectorAll('a[data-whatsapp-message]').forEach(link => {
+            const message = link.dataset.whatsappMessage;
+            if (message) {
+                link.href = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+            }
+        });
+    }
+
     // فحص واحد لقدرة الجهاز على "التحويم" الحقيقي (فأرة/لوحة تتبع) يُستخدم في أكثر
     // من مكان بالصفحة (كاروسيل الفريق وبطاقات المدن قابلة القلب)
     const pageCanHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
@@ -25,31 +37,35 @@ document.addEventListener('DOMContentLoaded', () => {
                 menuBtn.setAttribute('aria-expanded', 'false');
             });
         });
+
+        document.addEventListener('keydown', event => {
+            if (event.key === 'Escape' && !mobileMenu.classList.contains('hidden')) {
+                mobileMenu.classList.add('hidden');
+                menuBtn.setAttribute('aria-expanded', 'false');
+                menuBtn.focus();
+            }
+        });
     }
 
     // 2. ظهور العناصر بسلاسة وهدوء أثناء التمرير (Reveal Effects)
-    const observerOptions = {
-        root: null,
-        rootMargin: '0px',
-        threshold: 0.15
-    };
+    const supportsIntersectionObserver = 'IntersectionObserver' in window;
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (supportsIntersectionObserver && !prefersReducedMotion) {
+        const revealOnScroll = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-4');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { root: null, rootMargin: '0px', threshold: 0.15 });
 
-    const revealOnScroll = new IntersectionObserver((entries, observer) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('opacity-100', 'translate-y-0');
-                entry.target.classList.remove('opacity-0', 'translate-y-4');
-                observer.unobserve(entry.target);
-            }
+        document.querySelectorAll('section:not(#about) > div').forEach(section => {
+            section.classList.add('transition-all', 'duration-700', 'ease-out', 'opacity-0', 'translate-y-4');
+            revealOnScroll.observe(section);
         });
-    }, observerOptions);
-
-    // تطبيق الحركة التلقائية الهادئة على الأقسام الرئيسية
-    const sectionsToAnimate = document.querySelectorAll('section:not(#about) > div');
-    sectionsToAnimate.forEach(section => {
-        section.classList.add('transition-all', 'duration-700', 'ease-out', 'opacity-0', 'translate-y-4');
-        revealOnScroll.observe(section);
-    });
+    }
 
     // 3. كاروسيل فريق العمل: نقاط تتبع + تمرير بالنقر
     // يعتمد على IntersectionObserver بدلاً من قياس scrollLeft
@@ -79,7 +95,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const goToCard = (index) => {
                 const target = clamp(index);
                 setActive(target);
-                cards[target].scrollIntoView({ behavior: 'smooth', inline: 'start', block: 'nearest' });
+                cards[target].scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', inline: 'start', block: 'nearest' });
             };
 
             // بناء النقاط
@@ -96,15 +112,17 @@ document.addEventListener('DOMContentLoaded', () => {
 
             // احتياطي: يبقي النقاط متزامنة إذا مرّر المستخدم يدوياً باللمس أو لوحة المفاتيح
             // (بدون المرور عبر goToCard)
-            const cardObserver = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting && entry.intersectionRatio > 0.6) {
-                        setActive(cards.indexOf(entry.target));
-                    }
-                });
-            }, { root: carousel, threshold: [0.6] });
+            if (supportsIntersectionObserver) {
+                const cardObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting && entry.intersectionRatio > 0.6) {
+                            setActive(cards.indexOf(entry.target));
+                        }
+                    });
+                }, { root: carousel, threshold: [0.6] });
 
-            cards.forEach(card => cardObserver.observe(card));
+                cards.forEach(card => cardObserver.observe(card));
+            }
 
             if (canHover && prevZone && nextZone) {
                 // حاسوب: منطقتان ثابتتان فوق الإطار المرئي نفسه (وليس فوق بطاقة بعينها)
@@ -150,16 +168,28 @@ document.addEventListener('DOMContentLoaded', () => {
     // هاتف/لمس: نقرة تقلب البطاقة، نقرة أخرى تُعيدها
     // لوحة المفاتيح: Enter/Space تقلب البطاقة في كل الحالات (إتاحة)
     const cityFlipCards = document.querySelectorAll('.city-flip');
+    const toggleCityCard = (card) => {
+        const isFlipped = card.classList.toggle('is-flipped');
+        card.setAttribute('aria-expanded', String(isFlipped));
+        card.parentElement?.classList.toggle('is-flipped', isFlipped);
+    };
     cityFlipCards.forEach(card => {
-        if (!pageCanHover) {
-            card.addEventListener('click', () => {
-                card.classList.toggle('is-flipped');
+        if (pageCanHover) {
+            card.addEventListener('mouseenter', () => card.setAttribute('aria-expanded', 'true'));
+            card.addEventListener('mouseleave', () => {
+                card.setAttribute('aria-expanded', String(card.classList.contains('is-flipped')));
             });
         }
-        card.addEventListener('keydown', (e) => {
-            if (e.key === 'Enter' || e.key === ' ') {
-                e.preventDefault();
-                card.classList.toggle('is-flipped');
+        card.addEventListener('click', (event) => {
+            if (!event.target.closest('.city-flip-expand')) {
+                toggleCityCard(card);
+            }
+        });
+        card.addEventListener('keydown', (event) => {
+            if (event.target.closest('.city-flip-expand')) return;
+            if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault();
+                toggleCityCard(card);
             }
         });
     });
@@ -173,17 +203,27 @@ document.addEventListener('DOMContentLoaded', () => {
     if (lightbox && lightboxImg) {
         let lastFocus = null;
         const openLightbox = (src, alt) => {
+            if (!src) {
+                console.error('Cannot open the image preview: the image source is missing.');
+                return;
+            }
             lightboxImg.src = src;
             lightboxImg.alt = alt || '';
             lastFocus = document.activeElement;
             lightbox.classList.add('is-open');
-            lightboxClose?.focus();
+            lightbox.setAttribute('aria-hidden', 'false');
+            window.setTimeout(() => {
+                if (lightbox.classList.contains('is-open')) lightboxClose?.focus();
+            }, 0);
             document.body.style.overflow = 'hidden'; // منع التمرير خلف الصندوق
         };
 
         const closeLightbox = () => {
             lightbox.classList.remove('is-open');
-            lastFocus?.focus();
+            lightbox.setAttribute('aria-hidden', 'true');
+            window.setTimeout(() => {
+                if (!lightbox.classList.contains('is-open')) lastFocus?.focus();
+            }, 0);
             document.body.style.overflow = '';
         };
 
@@ -199,7 +239,13 @@ document.addEventListener('DOMContentLoaded', () => {
             if (e.target === lightbox) closeLightbox(); // نقر على الخلفية السوداء يُغلق
         });
         document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape' && lightbox.classList.contains('is-open')) closeLightbox();
+            if (!lightbox.classList.contains('is-open')) return;
+            if (e.key === 'Escape') {
+                closeLightbox();
+            } else if (e.key === 'Tab') {
+                e.preventDefault();
+                lightboxClose?.focus();
+            }
         });
     }
 
